@@ -1,0 +1,2 @@
+# BrickBounce_IOS_Privacy_Policy
+BrickBounce_IOS_PrivacyPolicy
